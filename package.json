@@ -1,0 +1,24 @@
+{
+  "name": "smart-library",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000-\u0000S\u0000m\u0000a\u0000r\u0000t\u0000-\u0000L\u0000i\u0000b\u0000r\u0000a\u0000r\u0000y\u0000\r\u0000 \u0000",
+  "main": "Book.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/menahemerlich/-Smart-Library.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/menahemerlich/-Smart-Library/issues"
+  },
+  "homepage": "https://github.com/menahemerlich/-Smart-Library#readme",
+  "dependencies": {
+    "nanoid": "^5.1.6"
+  }
+}
