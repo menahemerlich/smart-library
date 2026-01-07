@@ -17,6 +17,10 @@ await test("remove book test", ()=>{
     assert.equal(librery.removeBook(book.id), `book [${book.id}] is removed.`)
 })
 
+await test("remove book test", ()=>{
+    assert.equal(librery.removeBook(10), `book [10] is not exist.`)
+})
+
 
 
 

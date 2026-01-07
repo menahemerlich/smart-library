@@ -28,11 +28,11 @@ export class Librery{
     }
 }
 
-const librery = new Librery
-const book = new Book( "I'm here",  "History",  5,  7,  "01-02-2020")
-console.log(librery.addBook(book))
-console.log(librery.librery);
-console.log(librery.removeBook(librery.librery[0].id))
-console.log(librery.librery);
+// const librery = new Librery
+// const book = new Book( "I'm here",  "History",  5,  7,  "01-02-2020")
+// console.log(librery.addBook(book))
+// console.log(librery.librery);
+// console.log(librery.removeBook(librery.librery[0].id))
+// console.log(librery.librery);
 
 
